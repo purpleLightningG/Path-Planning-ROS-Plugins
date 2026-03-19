@@ -23,7 +23,6 @@ This repository contains a ROS package that implements an **A* Search Algorithm*
 ---
 
 ## 📂 Repository Structure
-```text
 custom_planner/
 ├── include/custom_planner/
 │   └── astar_planner.h      # C++ Header (Class definition & nav_core interface)
